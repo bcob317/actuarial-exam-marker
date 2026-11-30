@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-002",
+  "title": "Pricing a new product with no data",
+  "placeholder": true,
+  "question_type": "application",
+  "context": "A small insurer sells pet insurance for cats and dogs. It plans to launch a new policy covering vet fees for exotic pets, such as reptiles and parrots. It has never insured these animals before.",
+  "question_text": "Discuss the difficulties the insurer will face in setting premiums for the new policy.",
+  "max_marks": 4,
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "The insurer has no claims experience of its own for exotic pets to base premiums on.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p2",
+      "description": "External data could be used, for example from vets, reinsurers or other markets (half mark), but it may not be relevant to the insurer's own target customers or may be unreliable (half mark).",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p3",
+      "description": "Exotic pets are a very varied group, so different species have different risks (half mark) and each rating group will be small, making rates for it uncertain (half mark).",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p4",
+      "description": "There is a risk of anti-selection: owners who know their animal is likely to need treatment are more likely to buy the cover (half mark), and the insurer is poorly placed to detect this without experience (half mark).",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "The uncertainty calls for margins in the premium (half mark), but large margins make the product uncompetitive and reduce sales (half mark).",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "The cost of developing the product has to be recovered from what may be a small number of policies, so the expense loading per policy is hard to set.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "Vet fees for exotic animals may be high or vary widely because few vets specialise in them, making claim sizes hard to estimate.",
+      "marks": 1,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": [
+    {
+      "answer_id": "pub-002-a1",
+      "text": "- The insurer has no past claims data for exotic pets, so it has nothing of its own to base the premium on.\n- It could get data from vets or a reinsurer, but this may not reflect the kind of customers it will actually attract.\n- Reptiles and parrots have very different health risks, so one premium will not suit all, and splitting them gives tiny groups with unreliable rates.\n- Owners whose animals are already unwell are the most likely to buy, which pushes claims above what was assumed.\n- It will want to add a margin for all this uncertainty.",
+      "marker": "placeholder",
+      "human_marks": {"p1": 0.5, "p2": 1, "p3": 1, "p4": 0.5, "p5": 0.5, "p6": 0, "p7": 0},
+      "comment": "Anti-selection and margins each half made: no mention of detection or of competitiveness."
+    },
+    {
+      "answer_id": "pub-002-a2",
+      "text": "- Pricing is difficult because exotic pets are risky.\n- The insurer does not have any data on these animals.\n- The premium must be enough to cover claims and expenses and give a profit.\n- Competitors may charge less.",
+      "marker": "placeholder",
+      "human_marks": {"p1": 0.5, "p2": 0, "p3": 0, "p4": 0, "p5": 0, "p6": 0, "p7": 0},
+      "comment": "Mostly generic statements that would fit any pricing question."
+    }
+  ]
+}

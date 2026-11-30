@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-105",
+  "title": "Selling funeral cover through a comparison website",
+  "placeholder": false,
+  "question_type": "application",
+  "context": "Harbourside Mutual is a small mutual insurer. It sells whole-life policies with small sums insured, intended to pay for a funeral. Until now it has sold only through its own agents, who visit customers at home, fill in the application with them and collect the premium in cash each month. Applicants answer three questions about their health and there is no medical examination. Harbourside now plans to sell the same policy through a price comparison website, where customers apply online and pay by direct debit. It will pay the website a fee for each policy sold.",
+  "question_text": "Discuss how the experience of the business sold through the website may differ from that of Harbourside's existing business.",
+  "max_marks": 6,
+  "marks_available": 11.0,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "Mortality may be heavier, because no agent meets the applicant and poor health is easier to leave undisclosed.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p2",
+      "description": "There is a risk of anti-selection: people who know they are in poor health can seek out the insurer that asks least about it.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p3",
+      "description": "Alternatively, website customers may be younger or better off than those the agents visit, which would lighten mortality.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p4",
+      "description": "The mix of business by age, sex or sum insured may differ from that assumed in the premium rates.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "Lapse rates are likely to be higher, because customers who buy on price are more willing to switch later.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "There is no relationship with an agent to encourage the customer to keep the policy going.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "Collecting premiums by direct debit may improve persistency compared with collecting cash.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p8",
+      "description": "If a policy lapses soon after sale, the fee paid to the website will not have been recouped.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p9",
+      "description": "Expenses will change: running costs per policy should fall with no home visits or cash to handle, but there are new costs in the website's fee and the systems for online applications.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p10",
+      "description": "Sales volumes could be much higher because the website reaches far more people, which would spread fixed costs over more policies.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p11",
+      "description": "Sales will depend on ranking well on price, and the pressure to cut premiums in order to do so would reduce margins.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p12",
+      "description": "Fraud may be more common, for example applications made online using false details.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p13",
+      "description": "There is no past data for this channel, so its experience is uncertain and should be monitored separately.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p14",
+      "description": "Some website sales may replace sales the agents would otherwise have made.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p15",
+      "description": "Rapid growth would put a strain on capital, because of the cost of writing new business.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}

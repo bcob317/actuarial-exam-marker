@@ -1,0 +1,151 @@
+{
+  "set": "samples",
+  "data": "public",
+  "prompt_version": "rubric-v3",
+  "prompt_fingerprint": "483e7da4481c09f2",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "runs": 10,
+  "features": {
+    "evidence_required": true,
+    "extra_points": false,
+    "calibration_examples": 0
+  },
+  "created": "2026-11-25T15:16:47+00:00",
+  "cost_usd": 0.0289,
+  "answers": {
+    "pub-001-a1": {
+      "question_id": "pub-001",
+      "question_hash": "4b97e20e093b",
+      "run_totals": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "median": 2.0,
+      "spread": 0.0,
+      "failed_runs": 0
+    },
+    "pub-001-a2": {
+      "question_id": "pub-001",
+      "question_hash": "4b97e20e093b",
+      "run_totals": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "median": 0.5,
+      "spread": 0.0,
+      "failed_runs": 0
+    },
+    "pub-002-a1": {
+      "question_id": "pub-002",
+      "question_hash": "32e5d1219a50",
+      "run_totals": [
+        3.0,
+        3.5,
+        3.0,
+        3.0,
+        3.5,
+        3.5,
+        3.5,
+        3.5,
+        3.0,
+        3.5
+      ],
+      "median": 3.5,
+      "spread": 0.2449,
+      "failed_runs": 0
+    },
+    "pub-002-a2": {
+      "question_id": "pub-002",
+      "question_hash": "32e5d1219a50",
+      "run_totals": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "median": 0.5,
+      "spread": 0.0,
+      "failed_runs": 0
+    },
+    "pub-003-a1": {
+      "question_id": "pub-003",
+      "question_hash": "71190d0283ce",
+      "run_totals": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "median": 3.0,
+      "spread": 0.0,
+      "failed_runs": 0
+    },
+    "pub-003-a2": {
+      "question_id": "pub-003",
+      "question_hash": "71190d0283ce",
+      "run_totals": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "median": 2.0,
+      "spread": 0.0,
+      "failed_runs": 0
+    },
+    "pub-003-a3": {
+      "question_id": "pub-003",
+      "question_hash": "71190d0283ce",
+      "run_totals": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "median": 2.0,
+      "spread": 0.0,
+      "failed_runs": 0
+    }
+  }
+}

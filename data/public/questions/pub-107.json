@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-107",
+  "title": "Premium for a pet insurance policy",
+  "placeholder": false,
+  "question_type": "calculation",
+  "context": "Tamar Pet Cover sells annual insurance policies for dogs. Last year it had 8,000 policies in force and paid 2,600 claims totalling 1,170,000. For next year it expects the number of claims per policy to be unchanged and the average claim to be 6% higher. Its expenses are 35 per policy. The premium must also cover commission of 15% of the premium and a profit margin of 5% of the premium.",
+  "question_text": "Calculate the premium that Tamar Pet Cover should charge per policy next year. Show your working.",
+  "max_marks": 4,
+  "marks_available": 5.0,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "Claims cost per policy last year: 1,170,000 / 8,000 = 146.25.",
+      "marks": 1,
+      "alternatives": [
+        "Claim frequency of 2,600 / 8,000 = 0.325 together with an average claim of 1,170,000 / 2,600 = 450."
+      ],
+      "value": 146.25,
+      "tolerance": 0.01
+    },
+    {
+      "id": "p2",
+      "description": "Expected claims cost per policy next year, after the 6% increase: 146.25 x 1.06 = 155.03.",
+      "marks": 1,
+      "alternatives": [
+        "0.325 x 477 = 155.03, where 477 is the average claim increased by 6%."
+      ],
+      "value": 155.03,
+      "tolerance": 0.05,
+      "formula": "1.06 * p1"
+    },
+    {
+      "id": "p3",
+      "description": "Adds the expenses per policy: 155.03 + 35 = 190.03.",
+      "marks": 0.5,
+      "alternatives": [],
+      "value": 190.03,
+      "tolerance": 0.05,
+      "formula": "p2 + 35"
+    },
+    {
+      "id": "p4",
+      "description": "Recognises that commission and profit together take 20% of the premium.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "Premium: 190.03 / 0.80 = 237.53 (accept 237.50 to 237.55).",
+      "marks": 1,
+      "alternatives": [],
+      "value": 237.53,
+      "tolerance": 0.05,
+      "formula": "p3 / 0.8"
+    },
+    {
+      "id": "p6",
+      "description": "States an assumption behind the calculation, for example that the mix of dogs insured is unchanged.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "Checks the result for reasonableness, for example that claims are about 65% of the premium.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}

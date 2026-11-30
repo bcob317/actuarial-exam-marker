@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-103",
+  "title": "How a regulator protects savers",
+  "placeholder": false,
+  "question_type": "bookwork",
+  "context": null,
+  "question_text": "Outline the ways in which a regulator can protect people who buy long-term savings products.",
+  "max_marks": 5,
+  "marks_available": 10.5,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "Authorising firms, so that only those that meet minimum standards and are run by fit and proper people may sell.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p2",
+      "description": "Setting capital requirements, so that firms can still meet their promises when conditions turn against them.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p3",
+      "description": "Monitoring firms' financial strength through regular returns.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p4",
+      "description": "Requiring key product information, including charges, to be disclosed before sale in a form that lets products be compared.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "Rules on advice: an adviser must establish the customer's needs and recommend only products that suit them.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "Requiring advisers to hold suitable qualifications.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "Limiting what can be taken out of a customer's savings, through caps on product charges and limits or bans on commission.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p8",
+      "description": "Rules on how products are sold: advertising must be fair and not misleading, and the customer has a cooling-off period in which to cancel.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p9",
+      "description": "Requiring firms to handle complaints properly, with an independent ombudsman to refer them to.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p10",
+      "description": "A compensation scheme that pays customers if a firm fails.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p11",
+      "description": "Requiring customers' money to be held separately from the firm's own.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p12",
+      "description": "Powers to investigate, fine or withdraw authorisation from firms that break the rules.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p13",
+      "description": "Educating consumers about financial products.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p14",
+      "description": "Requiring fair treatment through the life of the product, for example regular statements.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-101",
+  "title": "Reasons for monitoring experience",
+  "placeholder": false,
+  "question_type": "bookwork",
+  "context": null,
+  "question_text": "Outline the reasons why an insurance company monitors its actual experience against the assumptions it has made.",
+  "max_marks": 3,
+  "marks_available": 6.0,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "To check whether the assumptions used in pricing, and those used to set reserves, are still appropriate.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p2",
+      "description": "So that assumptions and premium rates can be updated at the next review where experience has moved away from what was expected, completing the control cycle.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p3",
+      "description": "To pick up emerging trends early, such as a rising claim frequency, before they have become costly.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p4",
+      "description": "To understand where profit or loss has arisen, by comparing actual with expected for each item of experience.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "To see whether the company's controls are working as intended, such as its underwriting standards and its claims handling.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "To give management the information it needs for business planning and for assessing capital needs.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "To meet reporting requirements set by the regulator or by professional guidance.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p8",
+      "description": "To detect a change in the mix of business written, including signs of anti-selection.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}

@@ -1,0 +1,3 @@
+- The insurer has no claims history for exotic pets to work from.
+- Vet fees for these animals can be very high and vary a lot, because few vets specialise in them, so the size of claims is hard to predict.
+- A margin is needed for the uncertainty, but if it is too big the policy will be too expensive and few people will buy it.

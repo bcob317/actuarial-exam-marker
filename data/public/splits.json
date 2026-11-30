@@ -1,0 +1,198 @@
+{
+  "seed": 20261125,
+  "train_fraction": 0.3,
+  "assignments": {
+    "pub-101-a1": {
+      "question_id": "pub-101",
+      "split": "test"
+    },
+    "pub-101-a2": {
+      "question_id": "pub-101",
+      "split": "test"
+    },
+    "pub-101-a3": {
+      "question_id": "pub-101",
+      "split": "test"
+    },
+    "pub-101-a4": {
+      "question_id": "pub-101",
+      "split": "test"
+    },
+    "pub-101-a5": {
+      "question_id": "pub-101",
+      "split": "train"
+    },
+    "pub-101-a6": {
+      "question_id": "pub-101",
+      "split": "test"
+    },
+    "pub-102-a1": {
+      "question_id": "pub-102",
+      "split": "train"
+    },
+    "pub-102-a2": {
+      "question_id": "pub-102",
+      "split": "test"
+    },
+    "pub-102-a3": {
+      "question_id": "pub-102",
+      "split": "test"
+    },
+    "pub-102-a4": {
+      "question_id": "pub-102",
+      "split": "test"
+    },
+    "pub-102-a5": {
+      "question_id": "pub-102",
+      "split": "test"
+    },
+    "pub-102-a6": {
+      "question_id": "pub-102",
+      "split": "test"
+    },
+    "pub-103-a1": {
+      "question_id": "pub-103",
+      "split": "test"
+    },
+    "pub-103-a2": {
+      "question_id": "pub-103",
+      "split": "train"
+    },
+    "pub-103-a3": {
+      "question_id": "pub-103",
+      "split": "test"
+    },
+    "pub-103-a4": {
+      "question_id": "pub-103",
+      "split": "test"
+    },
+    "pub-103-a5": {
+      "question_id": "pub-103",
+      "split": "test"
+    },
+    "pub-103-a6": {
+      "question_id": "pub-103",
+      "split": "test"
+    },
+    "pub-104-a1": {
+      "question_id": "pub-104",
+      "split": "test"
+    },
+    "pub-104-a2": {
+      "question_id": "pub-104",
+      "split": "train"
+    },
+    "pub-104-a3": {
+      "question_id": "pub-104",
+      "split": "test"
+    },
+    "pub-104-a4": {
+      "question_id": "pub-104",
+      "split": "test"
+    },
+    "pub-104-a5": {
+      "question_id": "pub-104",
+      "split": "test"
+    },
+    "pub-104-a6": {
+      "question_id": "pub-104",
+      "split": "test"
+    },
+    "pub-105-a1": {
+      "question_id": "pub-105",
+      "split": "test"
+    },
+    "pub-105-a2": {
+      "question_id": "pub-105",
+      "split": "test"
+    },
+    "pub-105-a3": {
+      "question_id": "pub-105",
+      "split": "test"
+    },
+    "pub-105-a4": {
+      "question_id": "pub-105",
+      "split": "train"
+    },
+    "pub-105-a5": {
+      "question_id": "pub-105",
+      "split": "test"
+    },
+    "pub-105-a6": {
+      "question_id": "pub-105",
+      "split": "test"
+    },
+    "pub-106-a1": {
+      "question_id": "pub-106",
+      "split": "test"
+    },
+    "pub-106-a2": {
+      "question_id": "pub-106",
+      "split": "test"
+    },
+    "pub-106-a3": {
+      "question_id": "pub-106",
+      "split": "train"
+    },
+    "pub-106-a4": {
+      "question_id": "pub-106",
+      "split": "test"
+    },
+    "pub-106-a5": {
+      "question_id": "pub-106",
+      "split": "test"
+    },
+    "pub-106-a6": {
+      "question_id": "pub-106",
+      "split": "test"
+    },
+    "pub-107-a1": {
+      "question_id": "pub-107",
+      "split": "test"
+    },
+    "pub-107-a2": {
+      "question_id": "pub-107",
+      "split": "test"
+    },
+    "pub-107-a3": {
+      "question_id": "pub-107",
+      "split": "test"
+    },
+    "pub-107-a4": {
+      "question_id": "pub-107",
+      "split": "test"
+    },
+    "pub-107-a5": {
+      "question_id": "pub-107",
+      "split": "train"
+    },
+    "pub-107-a6": {
+      "question_id": "pub-107",
+      "split": "test"
+    },
+    "pub-108-a1": {
+      "question_id": "pub-108",
+      "split": "test"
+    },
+    "pub-108-a2": {
+      "question_id": "pub-108",
+      "split": "test"
+    },
+    "pub-108-a3": {
+      "question_id": "pub-108",
+      "split": "test"
+    },
+    "pub-108-a4": {
+      "question_id": "pub-108",
+      "split": "test"
+    },
+    "pub-108-a5": {
+      "question_id": "pub-108",
+      "split": "train"
+    },
+    "pub-108-a6": {
+      "question_id": "pub-108",
+      "split": "test"
+    }
+  }
+}

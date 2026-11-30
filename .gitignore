@@ -1,0 +1,46 @@
+# ── Never commit: local-only data and secrets ──────────────────────
+data/local/
+results/local/
+.env
+.env.*
+!.env.example
+
+# ── Web app (not part of this repository) ─────────────────────────────────────────────────────────────
+backend/
+frontend/
+database/
+ingestion/
+control_panel.py
+docker-compose.yml
+setup.sh
+start.command
+stop.command
+CP1 Control Panel.command
+scripts/reimport_all.py
+ARCHITECTURE.md
+docs/data-model.md
+.claude/
+
+# ── Local artefacts ──────────────────────────────────────────────────────────
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+.DS_Store
+results/runs.jsonl
+.Rhistory
+
+# Evaluation cache: raw model responses and pending batch ids. Rebuilt by eval/run_eval.py.
+results/cache/
+
+# Working instructions and the build spec. Kept out of the public repository.
+CLAUDE.md
+SPEC.md
+
+# The audit of the earlier web app. Kept out of the public repository.
+docs/AUDIT.md
+
+# Finder location shortcuts
+*.fileloc

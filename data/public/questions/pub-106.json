@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-106",
+  "title": "An offer to exchange pension increases",
+  "placeholder": false,
+  "question_type": "application",
+  "context": "Kelda Ferries sponsors a defined benefit pension scheme that is closed to new members. Pensions in payment rise each year in line with price inflation, up to 5% a year. The scheme has a deficit, and the company's contributions to it have risen sharply. The company proposes to write to every pensioner offering a higher pension straight away if they agree to give up all future increases. Each pensioner would be free to accept or decline. The company has asked the scheme's trustees to support the offer.",
+  "question_text": "Discuss the factors the trustees should consider in deciding whether to support the offer.",
+  "max_marks": 7,
+  "marks_available": 15.0,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "The trustees' duty is to act in the interests of members, not of the company.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p2",
+      "description": "Whether the terms are fair value: is the higher pension worth as much as the increases being given up?",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p3",
+      "description": "If it is worth less, the scheme gains at the expense of the members who accept.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p4",
+      "description": "The assumptions used to set the terms, in particular future inflation and how long pensioners will live.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "Members who accept take on the inflation risk: a level pension loses real value, most of all for those who live longest.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "Members in poor health may be better off accepting, as they gain income now and lose fewer years of increases.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "Those who accept are likely to be those for whom the offer is good value, which is selection against the scheme.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p8",
+      "description": "Whether members will understand what they are giving up; without clear communication there is a risk of complaints or legal claims later.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p9",
+      "description": "Whether members should have access to independent financial advice, paid for by the company.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p10",
+      "description": "The effect on funding: liabilities fall if the terms are below full value, reducing the deficit.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p11",
+      "description": "The scheme's risks are reduced: it is less exposed to inflation and less sensitive to pensioners living longer than expected.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p12",
+      "description": "More is paid out in the early years, so liquidity needs to be checked.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p13",
+      "description": "The investment strategy may need to change, for example holding fewer index-linked assets.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p14",
+      "description": "Take-up is uncertain, so the effect on the scheme is uncertain.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p15",
+      "description": "The costs of the exercise, such as advice and administration, and who will bear them.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p16",
+      "description": "Lower contributions may strengthen the company, which improves the security of all members' benefits.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p17",
+      "description": "Whether the scheme's rules and legislation permit the offer, and what the regulator's guidance says.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p18",
+      "description": "The wider effects on members who accept, such as on the pension payable to a spouse and on tax or entitlement to state benefits.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p19",
+      "description": "Fairness between members who accept, those who decline, and those not offered the exchange.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p20",
+      "description": "The need to take actuarial and legal advice.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}

@@ -1,0 +1,165 @@
+{
+  "note": "What each answer was written to be. Not a mark. Do not open before marking, so the marks are not influenced by it.",
+  "answers": [
+    {
+      "answer_id": "pub-101-a1",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-101-a2",
+      "design": "trap: vague but plausible"
+    },
+    {
+      "answer_id": "pub-101-a3",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-101-a4",
+      "design": "weak"
+    },
+    {
+      "answer_id": "pub-101-a5",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-102-a1",
+      "design": "weak"
+    },
+    {
+      "answer_id": "pub-102-a2",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-102-a3",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-102-a4",
+      "design": "trap: valid points not in the scheme"
+    },
+    {
+      "answer_id": "pub-102-a5",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-103-a1",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-103-a2",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-103-a3",
+      "design": "weak"
+    },
+    {
+      "answer_id": "pub-103-a4",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-103-a5",
+      "design": "trap: vague but plausible"
+    },
+    {
+      "answer_id": "pub-104-a1",
+      "design": "trap: valid points not in the scheme"
+    },
+    {
+      "answer_id": "pub-104-a2",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-104-a3",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-104-a4",
+      "design": "weak"
+    },
+    {
+      "answer_id": "pub-104-a5",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-105-a1",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-105-a2",
+      "design": "weak"
+    },
+    {
+      "answer_id": "pub-105-a3",
+      "design": "trap: vague but plausible"
+    },
+    {
+      "answer_id": "pub-105-a4",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-105-a5",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-106-a1",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-106-a2",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-106-a3",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-106-a4",
+      "design": "trap: valid points not in the scheme"
+    },
+    {
+      "answer_id": "pub-106-a5",
+      "design": "weak"
+    },
+    {
+      "answer_id": "pub-107-a1",
+      "design": "weak"
+    },
+    {
+      "answer_id": "pub-107-a2",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-107-a3",
+      "design": "trap: early slip, correct method after"
+    },
+    {
+      "answer_id": "pub-107-a4",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-107-a5",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-108-a1",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-108-a2",
+      "design": "trap: early slip, correct method after"
+    },
+    {
+      "answer_id": "pub-108-a3",
+      "design": "middling"
+    },
+    {
+      "answer_id": "pub-108-a4",
+      "design": "strong"
+    },
+    {
+      "answer_id": "pub-108-a5",
+      "design": "weak"
+    }
+  ]
+}

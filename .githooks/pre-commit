@@ -1,0 +1,4 @@
+#!/bin/sh
+# Blocks commits that include the local-only data folders, the web app or .env.
+# Enable once per clone with: git config core.hooksPath .githooks
+exec python3 "$(git rev-parse --show-toplevel)/scripts/check_no_local.py"

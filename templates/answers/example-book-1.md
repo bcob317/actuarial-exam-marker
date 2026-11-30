@@ -1,0 +1,3 @@
+- Lets the insurer write larger risks than its capital alone would support.
+- Protects it if one event, like a flood, causes many claims at once.
+- Makes results steadier from year to year.

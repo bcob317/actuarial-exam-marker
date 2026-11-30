@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-108",
+  "title": "Solvency cover after a stress",
+  "placeholder": false,
+  "question_type": "calculation",
+  "context": "Fenwick Life has assets of 520 million, of which 30% is invested in shares and the rest in bonds. Its liabilities are valued at 440 million. The regulator requires it to hold capital of at least 8% of its liabilities. Its solvency cover is its free assets (assets less liabilities) divided by the required capital. The regulator asks Fenwick Life to test a stress in which share values fall by 25%, bond values rise by 2% and the value of the liabilities rises by 3%.",
+  "question_text": "Calculate Fenwick Life's solvency cover after the stress, as a percentage. Show your working.",
+  "max_marks": 5,
+  "marks_available": 7.0,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "Shares before the stress: 30% x 520 = 156 million.",
+      "marks": 0.5,
+      "alternatives": [],
+      "value": 156,
+      "tolerance": 0.05
+    },
+    {
+      "id": "p2",
+      "description": "Bonds before the stress: 520 - 156 = 364 million.",
+      "marks": 0.5,
+      "alternatives": [],
+      "value": 364,
+      "tolerance": 0.05,
+      "formula": "520 - p1"
+    },
+    {
+      "id": "p3",
+      "description": "Shares after the stress: 156 x 0.75 = 117 million.",
+      "marks": 0.5,
+      "alternatives": [],
+      "value": 117,
+      "tolerance": 0.05,
+      "formula": "0.75 * p1"
+    },
+    {
+      "id": "p4",
+      "description": "Bonds after the stress: 364 x 1.02 = 371.28 million.",
+      "marks": 0.5,
+      "alternatives": [],
+      "value": 371.28,
+      "tolerance": 0.05,
+      "formula": "1.02 * p2"
+    },
+    {
+      "id": "p5",
+      "description": "Total assets after the stress: 117 + 371.28 = 488.28 million.",
+      "marks": 0.5,
+      "alternatives": [],
+      "value": 488.28,
+      "tolerance": 0.05,
+      "formula": "p3 + p4"
+    },
+    {
+      "id": "p6",
+      "description": "Liabilities after the stress: 440 x 1.03 = 453.2 million.",
+      "marks": 0.5,
+      "alternatives": [],
+      "value": 453.2,
+      "tolerance": 0.05
+    },
+    {
+      "id": "p7",
+      "description": "Free assets after the stress: 488.28 - 453.2 = 35.08 million.",
+      "marks": 1,
+      "alternatives": [],
+      "value": 35.08,
+      "tolerance": 0.05,
+      "formula": "p5 - p6"
+    },
+    {
+      "id": "p8",
+      "description": "Required capital, based on the stressed liabilities: 8% x 453.2 = 36.26 million.",
+      "marks": 1,
+      "alternatives": [],
+      "value": 36.256,
+      "tolerance": 0.01,
+      "formula": "0.08 * p6"
+    },
+    {
+      "id": "p9",
+      "description": "Solvency cover: 35.08 / 36.26 = 96.8% (accept 96.7% to 96.8%).",
+      "marks": 1,
+      "alternatives": [],
+      "value": 96.76,
+      "tolerance": 0.1,
+      "formula": "100 * p7 / p8"
+    },
+    {
+      "id": "p10",
+      "description": "Interprets the result: cover falls from 227% before the stress (80 / 35.2) to below 100%, so Fenwick Life would not meet the capital requirement.",
+      "marks": 1,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}

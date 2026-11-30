@@ -1,0 +1,1277 @@
+{
+  "set": "human",
+  "answers": [
+    {
+      "answer_id": "pub-101-a1",
+      "question_id": "pub-101",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 1.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-101-a1.md"
+    },
+    {
+      "answer_id": "pub-101-a2",
+      "question_id": "pub-101",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.5,
+            "p7": 0.0,
+            "p8": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-101-a2.md"
+    },
+    {
+      "answer_id": "pub-101-a3",
+      "question_id": "pub-101",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 0.5,
+            "p3": 1.0,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 0.5,
+            "p8": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-101-a3.md"
+    },
+    {
+      "answer_id": "pub-101-a4",
+      "question_id": "pub-101",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-101-a4.md"
+    },
+    {
+      "answer_id": "pub-101-a5",
+      "question_id": "pub-101",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.5,
+            "p8": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-101-a5.md"
+    },
+    {
+      "answer_id": "pub-101-a6",
+      "question_id": "pub-101",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-101-a6.md"
+    },
+    {
+      "answer_id": "pub-102-a1",
+      "question_id": "pub-102",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-102-a1.md"
+    },
+    {
+      "answer_id": "pub-102-a2",
+      "question_id": "pub-102",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 1.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-102-a2.md"
+    },
+    {
+      "answer_id": "pub-102-a3",
+      "question_id": "pub-102",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.5,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-102-a3.md"
+    },
+    {
+      "answer_id": "pub-102-a4",
+      "question_id": "pub-102",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.5,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-102-a4.md"
+    },
+    {
+      "answer_id": "pub-102-a5",
+      "question_id": "pub-102",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 1.0,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 1.0,
+            "p8": 1.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-102-a5.md"
+    },
+    {
+      "answer_id": "pub-102-a6",
+      "question_id": "pub-102",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 1.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-102-a6.md"
+    },
+    {
+      "answer_id": "pub-103-a1",
+      "question_id": "pub-103",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 1.0,
+            "p3": 0.0,
+            "p4": 1.0,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 0.5,
+            "p8": 0.5,
+            "p9": 0.5,
+            "p10": 1.0,
+            "p11": 0.0,
+            "p12": 0.5,
+            "p13": 0.0,
+            "p14": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-103-a1.md"
+    },
+    {
+      "answer_id": "pub-103-a2",
+      "question_id": "pub-103",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 1.0,
+            "p3": 0.0,
+            "p4": 1.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.5,
+            "p9": 0.0,
+            "p10": 1.0,
+            "p11": 0.0,
+            "p12": 0.5,
+            "p13": 0.0,
+            "p14": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-103-a2.md"
+    },
+    {
+      "answer_id": "pub-103-a3",
+      "question_id": "pub-103",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.5,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-103-a3.md"
+    },
+    {
+      "answer_id": "pub-103-a4",
+      "question_id": "pub-103",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.0,
+            "p4": 0.5,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.5,
+            "p9": 0.5,
+            "p10": 0.5,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-103-a4.md"
+    },
+    {
+      "answer_id": "pub-103-a5",
+      "question_id": "pub-103",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-103-a5.md"
+    },
+    {
+      "answer_id": "pub-103-a6",
+      "question_id": "pub-103",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 1.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.5,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.5,
+            "p13": 0.5,
+            "p14": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-103-a6.md"
+    },
+    {
+      "answer_id": "pub-104-a1",
+      "question_id": "pub-104",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.5,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.5,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-104-a1.md"
+    },
+    {
+      "answer_id": "pub-104-a2",
+      "question_id": "pub-104",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 1.0,
+            "p3": 1.0,
+            "p4": 1.0,
+            "p5": 1.0,
+            "p6": 1.0,
+            "p7": 1.0,
+            "p8": 0.5,
+            "p9": 0.0,
+            "p10": 0.5,
+            "p11": 1.0,
+            "p12": 0.5,
+            "p13": 0.5,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-104-a2.md"
+    },
+    {
+      "answer_id": "pub-104-a3",
+      "question_id": "pub-104",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 1.0,
+            "p3": 0.5,
+            "p4": 1.0,
+            "p5": 0.5,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.5,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-104-a3.md"
+    },
+    {
+      "answer_id": "pub-104-a4",
+      "question_id": "pub-104",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-104-a4.md"
+    },
+    {
+      "answer_id": "pub-104-a5",
+      "question_id": "pub-104",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 0.5,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.5,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.5,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-104-a5.md"
+    },
+    {
+      "answer_id": "pub-104-a6",
+      "question_id": "pub-104",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 1.0,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.5,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-104-a6.md"
+    },
+    {
+      "answer_id": "pub-105-a1",
+      "question_id": "pub-105",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 1.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 1.0,
+            "p10": 0.5,
+            "p11": 1.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-105-a1.md"
+    },
+    {
+      "answer_id": "pub-105-a2",
+      "question_id": "pub-105",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.5,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-105-a2.md"
+    },
+    {
+      "answer_id": "pub-105-a3",
+      "question_id": "pub-105",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-105-a3.md"
+    },
+    {
+      "answer_id": "pub-105-a4",
+      "question_id": "pub-105",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.5,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 1.0,
+            "p10": 0.5,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-105-a4.md"
+    },
+    {
+      "answer_id": "pub-105-a5",
+      "question_id": "pub-105",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 1.0,
+            "p3": 1.0,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 1.0,
+            "p10": 1.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.5,
+            "p14": 0.0,
+            "p15": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-105-a5.md"
+    },
+    {
+      "answer_id": "pub-105-a6",
+      "question_id": "pub-105",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 1.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 1.0,
+            "p10": 0.5,
+            "p11": 0.0,
+            "p12": 0.5,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-105-a6.md"
+    },
+    {
+      "answer_id": "pub-106-a1",
+      "question_id": "pub-106",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 1.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 0.0,
+            "p8": 0.5,
+            "p9": 0.0,
+            "p10": 0.5,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0,
+            "p16": 1.0,
+            "p17": 0.0,
+            "p18": 0.0,
+            "p19": 0.0,
+            "p20": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-106-a1.md"
+    },
+    {
+      "answer_id": "pub-106-a2",
+      "question_id": "pub-106",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 1.0,
+            "p3": 0.5,
+            "p4": 1.0,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 1.0,
+            "p8": 1.0,
+            "p9": 1.0,
+            "p10": 0.5,
+            "p11": 1.0,
+            "p12": 1.0,
+            "p13": 0.5,
+            "p14": 0.5,
+            "p15": 0.5,
+            "p16": 1.0,
+            "p17": 0.5,
+            "p18": 0.5,
+            "p19": 0.0,
+            "p20": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-106-a2.md"
+    },
+    {
+      "answer_id": "pub-106-a3",
+      "question_id": "pub-106",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 1.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.5,
+            "p9": 0.0,
+            "p10": 0.5,
+            "p11": 0.5,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0,
+            "p16": 0.0,
+            "p17": 0.5,
+            "p18": 0.0,
+            "p19": 0.0,
+            "p20": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-106-a3.md"
+    },
+    {
+      "answer_id": "pub-106-a4",
+      "question_id": "pub-106",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.5,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0,
+            "p16": 0.0,
+            "p17": 0.0,
+            "p18": 0.0,
+            "p19": 0.0,
+            "p20": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-106-a4.md"
+    },
+    {
+      "answer_id": "pub-106-a5",
+      "question_id": "pub-106",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0,
+            "p16": 0.0,
+            "p17": 0.0,
+            "p18": 0.0,
+            "p19": 0.0,
+            "p20": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-106-a5.md"
+    },
+    {
+      "answer_id": "pub-106-a6",
+      "question_id": "pub-106",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 1.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.5,
+            "p10": 0.5,
+            "p11": 0.0,
+            "p12": 0.0,
+            "p13": 0.0,
+            "p14": 0.0,
+            "p15": 0.0,
+            "p16": 0.5,
+            "p17": 0.5,
+            "p18": 0.0,
+            "p19": 0.5,
+            "p20": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-106-a6.md"
+    },
+    {
+      "answer_id": "pub-107-a1",
+      "question_id": "pub-107",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.5,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-107-a1.md"
+    },
+    {
+      "answer_id": "pub-107-a2",
+      "question_id": "pub-107",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 1.0,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-107-a2.md"
+    },
+    {
+      "answer_id": "pub-107-a3",
+      "question_id": "pub-107",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 1.0,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.0,
+            "p7": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-107-a3.md"
+    },
+    {
+      "answer_id": "pub-107-a4",
+      "question_id": "pub-107",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 1.0,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.5,
+            "p7": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-107-a4.md"
+    },
+    {
+      "answer_id": "pub-107-a5",
+      "question_id": "pub-107",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 0.0,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.0,
+            "p7": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-107-a5.md"
+    },
+    {
+      "answer_id": "pub-107-a6",
+      "question_id": "pub-107",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 1.0,
+            "p2": 1.0,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 1.0,
+            "p6": 0.0,
+            "p7": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-107-a6.md"
+    },
+    {
+      "answer_id": "pub-108-a1",
+      "question_id": "pub-108",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 0.5,
+            "p6": 0.5,
+            "p7": 1.0,
+            "p8": 0.0,
+            "p9": 1.0,
+            "p10": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-108-a1.md"
+    },
+    {
+      "answer_id": "pub-108-a2",
+      "question_id": "pub-108",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 0.0,
+            "p6": 0.5,
+            "p7": 1.0,
+            "p8": 1.0,
+            "p9": 0.0,
+            "p10": 0.5
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-108-a2.md"
+    },
+    {
+      "answer_id": "pub-108-a3",
+      "question_id": "pub-108",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 1.0,
+            "p9": 0.0,
+            "p10": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-108-a3.md"
+    },
+    {
+      "answer_id": "pub-108-a4",
+      "question_id": "pub-108",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 0.5,
+            "p6": 0.5,
+            "p7": 1.0,
+            "p8": 1.0,
+            "p9": 1.0,
+            "p10": 1.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-108-a4.md"
+    },
+    {
+      "answer_id": "pub-108-a5",
+      "question_id": "pub-108",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.0,
+            "p2": 0.0,
+            "p3": 0.0,
+            "p4": 0.0,
+            "p5": 0.0,
+            "p6": 0.0,
+            "p7": 0.0,
+            "p8": 0.0,
+            "p9": 0.0,
+            "p10": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-108-a5.md"
+    },
+    {
+      "answer_id": "pub-108-a6",
+      "question_id": "pub-108",
+      "markings": [
+        {
+          "marker": "ben",
+          "points": {
+            "p1": 0.5,
+            "p2": 0.5,
+            "p3": 0.5,
+            "p4": 0.5,
+            "p5": 0.5,
+            "p6": 0.5,
+            "p7": 1.0,
+            "p8": 1.0,
+            "p9": 1.0,
+            "p10": 0.0
+          },
+          "total": null,
+          "comments": {}
+        }
+      ],
+      "file": "pub-108-a6.md"
+    }
+  ]
+}

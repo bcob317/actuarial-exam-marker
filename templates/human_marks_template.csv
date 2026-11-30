@@ -1,0 +1,22 @@
+question_id,answer_id,point_id,marks_awarded,max_marks,marker,comment
+pub-003,example-calc-1,p1,1,1,ben,Correct discount factor
+pub-003,example-calc-1,p2,0,1,ben,Third present value is wrong
+pub-003,example-calc-1,p3,1,1,ben,Follow-through: the total is right for the candidate's own figures
+pub-003,example-calc-1,p1,1,1,ben_r2,
+pub-003,example-calc-1,p2,0,1,ben_r2,
+pub-003,example-calc-1,p3,1,1,ben_r2,
+pub-002,example-app-1,p1,0.5,0.5,ben,
+pub-002,example-app-1,p2,0,1,ben,
+pub-002,example-app-1,p3,0,1,ben,
+pub-002,example-app-1,p4,0,1,ben,
+pub-002,example-app-1,p5,1,1,ben,Both halves made
+pub-002,example-app-1,p6,0,0.5,ben,
+pub-002,example-app-1,p7,1,1,ben,
+pub-002,example-app-1,p1,0.5,0.5,ben_r2,
+pub-002,example-app-1,p2,0,1,ben_r2,
+pub-002,example-app-1,p3,0,1,ben_r2,
+pub-002,example-app-1,p4,0,1,ben_r2,
+pub-002,example-app-1,p5,1,1,ben_r2,
+pub-002,example-app-1,p6,0,0.5,ben_r2,
+pub-002,example-app-1,p7,0.5,1,ben_r2,Says fees are high but not why
+pub-001,example-book-1,,1.5,3,ben,Total only: leave point_id blank

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-104",
+  "title": "Lifetime mortgages at a building society",
+  "placeholder": false,
+  "question_type": "application",
+  "context": "Calder Vale Building Society is a small lender. It takes deposits from savers and makes ordinary repayment mortgages, all in one region. It plans to start offering lifetime mortgages to homeowners aged 65 and over. Under a lifetime mortgage the borrower receives a lump sum and makes no repayments. Interest is added to the loan each year at a fixed rate. The loan and the interest that has built up are repaid from the sale of the house when the borrower dies or moves into long-term care. Calder Vale will guarantee that the amount repaid never exceeds the sale proceeds of the house.",
+  "question_text": "Discuss the risks to Calder Vale of offering lifetime mortgages.",
+  "max_marks": 5,
+  "marks_available": 11.5,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "Borrowers may live longer than expected, so loans run for longer and more interest builds up than was assumed.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p2",
+      "description": "House prices may rise more slowly than the loan interest rate, or fall, so that sale proceeds are less than the debt.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p3",
+      "description": "Because of its guarantee, Calder Vale bears the shortfall whenever the debt exceeds the sale proceeds, which becomes more likely the longer a loan runs.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p4",
+      "description": "Its lending is all in one region, so a local fall in house prices would affect many loans at once.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "It receives no cash until a loan ends, while it must go on paying interest to savers throughout.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "The loans are very long term but are funded by deposits that savers can withdraw at short notice.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "The loan rate is fixed, so its margin is squeezed if the rates it pays savers rise.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p8",
+      "description": "The timing of repayment is uncertain, because it depends on death or a move into care.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p9",
+      "description": "Borrowers may repay early when interest rates fall, so the most profitable loans are lost.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p10",
+      "description": "It has no experience or data for this business, so the interest rate or the amount it lends may be set wrongly.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p11",
+      "description": "The sale value may be lower if elderly owners have not kept the house in repair, and selling after a death may be slow and costly.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p12",
+      "description": "Families may complain later that the borrower did not understand the loan, damaging its reputation.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p13",
+      "description": "The regulatory or capital requirements for these loans may be more demanding, or may change.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p14",
+      "description": "It will need new systems and staff with the right expertise.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p15",
+      "description": "Demand may be low, so that set-up costs are not recovered.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}

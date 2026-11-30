@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-003",
+  "title": "Present value of level payments",
+  "placeholder": true,
+  "question_type": "calculation",
+  "context": null,
+  "question_text": "A contract pays 1,000 at the end of each of the next 3 years. Calculate the present value of the payments at an effective interest rate of 5% a year. Show your working.",
+  "max_marks": 3,
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "Correct discount factor: v = 1/1.05 = 0.9524. Accept the expression 1/1.05 left unevaluated.",
+      "marks": 1,
+      "alternatives": [
+        "Discounts a payment by dividing by 1.05 for each year, for example 1000/1.05 = 952.38."
+      ],
+      "value": 0.95238,
+      "tolerance": 0.0005
+    },
+    {
+      "id": "p2",
+      "description": "Correct annuity factor: v + v^2 + v^3 = 2.7232 (accept 2.72 to 2.727).",
+      "marks": 1,
+      "alternatives": [
+        "Correct individual present values of 952.38, 907.03 and 863.84."
+      ],
+      "value": 2.7232,
+      "tolerance": 0.0035,
+      "formula": "p1 + p1**2 + p1**3"
+    },
+    {
+      "id": "p3",
+      "description": "Correct final answer: 1000 times the annuity factor = 2,723 (accept 2,723.2 or 2,723.25).",
+      "marks": 1,
+      "alternatives": [],
+      "value": 2723.25,
+      "tolerance": 0.5,
+      "formula": "1000 * p2"
+    }
+  ],
+  "sample_answers": [
+    {
+      "answer_id": "pub-003-a1",
+      "text": "v = 1/1.05 = 0.95238\nPV = 1000 x (v + v^2 + v^3)\n= 1000 x (0.95238 + 0.90703 + 0.86384)\n= 1000 x 2.72325\n= 2,723.25",
+      "marker": "placeholder",
+      "human_marks": {
+        "p1": 1,
+        "p2": 1,
+        "p3": 1
+      },
+      "comment": "Fully correct."
+    },
+    {
+      "answer_id": "pub-003-a2",
+      "text": "v = 1/1.05\nPV = 1000 x (v + v^2 + v^3)\n= 1000 x 2.8594\n= 2,859",
+      "marker": "placeholder",
+      "human_marks": {
+        "p1": 1,
+        "p2": 0,
+        "p3": 1
+      },
+      "comment": "Arithmetic slip in the annuity factor, penalised once. The final answer follows correctly from the candidate's own factor, so it earns the mark as follow-through."
+    },
+    {
+      "answer_id": "pub-003-a3",
+      "text": "v = 1/1.05 = 0.9254\nAnnuity factor = v + v^2 + v^3 = 0.9254 + 0.8564 + 0.7925 = 2.5743\nPV = 1000 x 2.5743 = 2,574.30",
+      "marker": "placeholder",
+      "human_marks": {
+        "p1": 0,
+        "p2": 1,
+        "p3": 1
+      },
+      "comment": "Early slip: the discount factor is mis-keyed as 0.9254 instead of 0.9524. That loses the first mark only. The annuity factor and the final answer use the right method and follow correctly from the candidate's own figure, so both earn follow-through marks."
+    }
+  ]
+}

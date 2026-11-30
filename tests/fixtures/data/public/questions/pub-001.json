@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-001",
+  "title": "Reasons for buying reinsurance",
+  "placeholder": true,
+  "question_type": "bookwork",
+  "context": null,
+  "question_text": "Outline the reasons why a general insurance company might buy reinsurance.",
+  "max_marks": 3,
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "To limit the insurer's exposure to a single very large claim or risk.",
+      "marks": 0.5,
+      "alternatives": ["To cap the loss the insurer can suffer on any one policy."]
+    },
+    {
+      "id": "p2",
+      "description": "To protect against an accumulation of claims from one event, such as a catastrophe.",
+      "marks": 0.5,
+      "alternatives": ["To protect against many policies claiming at once after a storm, flood or similar event."]
+    },
+    {
+      "id": "p3",
+      "description": "To smooth results by reducing the volatility of claims experience from year to year.",
+      "marks": 0.5,
+      "alternatives": ["To make profits more stable."]
+    },
+    {
+      "id": "p4",
+      "description": "To increase capacity, so the insurer can write more business or larger risks than its capital would otherwise allow.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "To gain access to the reinsurer's expertise or data, for example on pricing or underwriting unfamiliar risks.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "To reduce the capital the insurer is required to hold, or to improve its solvency position.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "To support entering a new class of business or market where the insurer has little experience.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": [
+    {
+      "answer_id": "pub-001-a1",
+      "text": "- Reinsurance limits how much the insurer can lose on any one very large claim.\n- It protects against a build-up of many claims from a single event, such as a storm.\n- Profits are less volatile from one year to the next.\n- The insurer can accept bigger risks than its own capital would allow.",
+      "marker": "placeholder",
+      "human_marks": {"p1": 0.5, "p2": 0.5, "p3": 0.5, "p4": 0.5, "p5": 0, "p6": 0, "p7": 0},
+      "comment": "Four clear points."
+    },
+    {
+      "answer_id": "pub-001-a2",
+      "text": "- Reinsurance makes the company safer.\n- It is a good way of managing risk.\n- The reinsurer has technical expertise that the insurer can use when pricing unusual risks.",
+      "marker": "placeholder",
+      "human_marks": {"p1": 0, "p2": 0, "p3": 0, "p4": 0, "p5": 0.5, "p6": 0, "p7": 0},
+      "comment": "First two bullets are too vague to earn a mark."
+    }
+  ]
+}

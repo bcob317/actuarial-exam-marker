@@ -1,0 +1,24 @@
+[project]
+name = "actuarial-exam-marker"
+version = "0.1.0"
+description = "Rubric-based LLM marker for written actuarial exam answers, with an evaluation harness."
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "anthropic>=0.95",
+    "pydantic>=2.10",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+import = ["pymupdf>=1.24"]   # only for marker.import_papers, which reads PDFs
+eval = ["matplotlib>=3.9"]    # charts for the evaluation report
+old-matcher = ["sentence-transformers>=5.0"]   # only for the optional old-matcher comparison arm
+
+[tool.setuptools]
+packages = ["marker", "eval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

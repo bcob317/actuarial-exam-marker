@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "question_id": "pub-102",
+  "title": "Requirements of a pricing model",
+  "placeholder": false,
+  "question_type": "bookwork",
+  "context": null,
+  "question_text": "Describe the requirements that a model should meet before an insurance company relies on it to set premium rates.",
+  "max_marks": 4,
+  "marks_available": 8.0,
+  "source": {
+    "origin": "ai_generated",
+    "status": "draft_for_review"
+  },
+  "marking_points": [
+    {
+      "id": "p1",
+      "description": "The model must be fit for the purpose it is being used for.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p2",
+      "description": "It should be documented well enough for others to understand and maintain it.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p3",
+      "description": "It should allow for every feature of the business that has a material effect on the result, such as claims, expenses and lapses.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p4",
+      "description": "The values given to its parameters should suit the business being priced, drawing on relevant and credible data.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p5",
+      "description": "Its workings and output should be clear enough to be explained to the people who will use the results.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p6",
+      "description": "It should be possible to check the results independently for reasonableness, for example against past experience.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p7",
+      "description": "It should be neither so complex that the results are hard to interpret or costly to produce, nor so simple that it leaves out behaviour that matters.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p8",
+      "description": "It should be flexible: capable of being refined as circumstances change, and able to produce results under a range of scenarios.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p9",
+      "description": "It should allow for the way variables move together, for example lapses rising when premiums are increased.",
+      "marks": 1,
+      "alternatives": []
+    },
+    {
+      "id": "p10",
+      "description": "It should reflect how management and policyholders are likely to behave.",
+      "marks": 0.5,
+      "alternatives": []
+    },
+    {
+      "id": "p11",
+      "description": "The time and cost of running it should be in proportion to the importance of the decision.",
+      "marks": 0.5,
+      "alternatives": []
+    }
+  ],
+  "sample_answers": []
+}
